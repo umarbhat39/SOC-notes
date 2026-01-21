@@ -3,3 +3,5 @@
 - Cyber Kill Chain
 - Unified Kill Chain
 - MITRE (ATT&CK, CAR)
+- Alerting and Detection Strategy Framework ADS
+- Detection Maturity Level Model DML
