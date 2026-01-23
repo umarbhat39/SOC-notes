@@ -20,8 +20,28 @@ OSINT Framework provides the collection of OSINT tools based on various categori
     - Exploitation
     - Installation
     - Command & Control
-    - Actions on Objectives 
+    - Actions on Objectives
+
 - Unified Kill Chain
+     - Reconnaissance.
+     - ​Resource Development.
+     - ​Delivery.
+     - ​Social Engineering.
+     - ​Exploitation.
+     - ​Persistence.
+     - ​Defense Evasion.
+     - ​Command & Control.
+     - ​Pivoting.
+     - ​Discovery.
+     - ​Privilege Escalation.
+     - ​Execution.
+     - ​Credential Access.
+     - ​Lateral Movement.
+     - ​Collection.
+     - ​Exfiltration.
+     - ​Impact.
+     * ​Objectives.
+
 - MITRE (ATT&CK, CAR)
 - Alerting and Detection Strategy Framework ADS
 - Detection Maturity Level Model DML
