@@ -39,3 +39,12 @@
 - https://phishtank.com
 - https://www.spamhaus.org
 - https://github.com/ninoseki/eml_analyzer
+
+# Resources to provide you with access to the samples, malicious feeds, and YARA results
+
+- MalwareBazaar https://bazaar.abuse.ch/
+- Malshare https://malshare.com/
+
+# Detection Rules
+###  platform, where security professionals share their detection rules for different kinds of threats including the latest CVE's that are being exploited in the wild by adversaries.
+- SOC Prime Threat Detection Marketplace  https://tdm.socprime.com/
