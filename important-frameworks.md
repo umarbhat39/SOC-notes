@@ -40,7 +40,7 @@ OSINT Framework provides the collection of OSINT tools based on various categori
      - ​Collection.
      - ​Exfiltration.
      - ​Impact.
-     * ​Objectives.
+     - ​Objectives.
 
 - MITRE (ATT&CK, CAR)
 - Alerting and Detection Strategy Framework ADS
