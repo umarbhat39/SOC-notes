@@ -42,6 +42,6 @@ OSINT Framework provides the collection of OSINT tools based on various categori
      - ​Impact.
      - ​Objectives.
 
-- MITRE (ATT&CK, CAR)
+- MITRE (MITRE ATT&CK®, the CAR Knowledge Base, D3FEND, MITRE Engage™,  ATT&CK Navigator,  MITRE ATT&CK Matrix)
 - Alerting and Detection Strategy Framework ADS
 - Detection Maturity Level Model DML
